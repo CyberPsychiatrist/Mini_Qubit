@@ -1,0 +1,111 @@
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(120deg, #f8fafc 0%, #e0e7ef 100%);
+    min-height: 100vh;
+}
+
+
+h1, h2 {
+    color: #2c3e50;
+    text-align: center;
+    margin-top: 30px;
+    letter-spacing: 1px;
+}
+
+
+ul {
+    list-style-type: none;
+    padding: 0;
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+
+li {
+    margin: 20px 0;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+    padding: 24px 28px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: box-shadow 0.2s;
+}
+li:hover {
+    box-shadow: 0 4px 16px rgba(44, 62, 80, 0.16);
+}
+
+
+a {
+    text-decoration: none;
+    color: #2563eb;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+a:hover {
+    text-decoration: underline;
+    color: #1e40af;
+}
+
+
+button {
+    margin-top: 14px;
+    padding: 8px 18px;
+    background: linear-gradient(90deg, #2563eb 0%, #38bdf8 100%);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 1px 4px rgba(44, 62, 80, 0.08);
+    transition: background 0.2s, transform 0.1s;
+}
+button:hover {
+    background: linear-gradient(90deg, #1e40af 0%, #0ea5e9 100%);
+    transform: translateY(-2px) scale(1.03);
+}
+
+form {
+    background: #fff;
+    max-width: 400px;
+    margin: 40px auto 0 auto;
+    padding: 32px 28px 24px 28px;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(44, 62, 80, 0.10);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+label {
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 4px;
+}
+
+input[type="text"], input[type="password"] {
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 1rem;
+    background: #f1f5f9;
+    margin-bottom: 8px;
+    outline: none;
+    transition: border 0.2s;
+}
+input[type="text"]:focus, input[type="password"]:focus {
+    border: 1.5px solid #2563eb;
+    background: #fff;
+}
+
+#signup-msg, #login-msg {
+    text-align: center;
+    color: #e11d48;
+    margin-top: 10px;
+    font-weight: 500;
+}
